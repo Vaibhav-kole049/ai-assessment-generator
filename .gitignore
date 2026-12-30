@@ -1,0 +1,27 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Archives / temporary bundles
+*.zip
+*.log
+
+# Java / Maven
+target/
+**/target/
+
+# Node / Vite
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# IDEs & OS
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
